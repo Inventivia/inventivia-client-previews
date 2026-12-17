@@ -1,6 +1,3 @@
 # InventivIA client previews
 
-Temporary client previews. All HTML files include `noindex,nofollow` and root `robots.txt` disallows crawling.
-
-- `/decyde/`
-- `/inventivia/`
+Previews retiradas el 2026-12-17. No hay webs publicadas.
